@@ -9,7 +9,7 @@ export default async function Home() {
   if (userId) redirect("/dashboard");
 
   return (
-    <main className="min-h-screen flex items-center justify-center bg-gray-200 font-sans">
+    <main className="min-h-screen p-4 flex items-center justify-center bg-violet-300 font-sans">
       <div className="bg-white shadow-md rounded-xl overflow-hidden text-center max-w-md w-full">
         <div className="h-86 relative">
           <Image
@@ -20,9 +20,7 @@ export default async function Home() {
           />
         </div>
         <div className="p-4">
-          <h1 className="text-xl font-semibold mb-4 text-gray-700">
-            Welcome to Scheduler
-          </h1>
+          <h1 className="text-xl font-semibold mb-4 text-gray-700">Book</h1>
           <div className="max-w-3xl flex flex-col items-center justify-center text-gray-200 gap-4">
             <Link
               href="/sign-in"
